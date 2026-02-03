@@ -1,0 +1,27 @@
+html, body {
+  height: 100%;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, #84ace9, #6610f2);
+  padding: 100px 0;
+}
+
+/* Footer */
+.footer {
+  background: #000509;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
